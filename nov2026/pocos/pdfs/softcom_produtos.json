@@ -1,0 +1,582 @@
+{
+ "products": [
+  {
+   "produto": "SALGADOS FRITOS",
+   "qtd": 7539.0,
+   "valor_venda": 75385.36,
+   "lucro_bruto": 56215.36
+  },
+  {
+   "produto": "SALGADOOS ASSADOS",
+   "qtd": 1269.0,
+   "valor_venda": 14621.51,
+   "lucro_bruto": 10835.51
+  },
+  {
+   "produto": "COXINHA DE COSTELA DO (TUTTI)",
+   "qtd": 1275.0,
+   "valor_venda": 12749.48,
+   "lucro_bruto": 10233.98
+  },
+  {
+   "produto": "SUCOS DE POLPAS",
+   "qtd": 749.0,
+   "valor_venda": 9735.93,
+   "lucro_bruto": 9654.09
+  },
+  {
+   "produto": "TORTA DE FRANGO DO (TUTTI)",
+   "qtd": 437.0,
+   "valor_venda": 5244.0,
+   "lucro_bruto": 3975.5
+  },
+  {
+   "produto": "CAÇULINHA",
+   "qtd": 1162.0,
+   "valor_venda": 4132.37,
+   "lucro_bruto": 3306.51
+  },
+  {
+   "produto": "SUCO DE LARANJA 500ML",
+   "qtd": 291.0,
+   "valor_venda": 4074.0,
+   "lucro_bruto": 3059.0
+  },
+  {
+   "produto": "LATAS DE COCA COLA",
+   "qtd": 446.0,
+   "valor_venda": 3179.0,
+   "lucro_bruto": 2508.92
+  },
+  {
+   "produto": "COCA COLA 600ML",
+   "qtd": 306.0,
+   "valor_venda": 3059.89,
+   "lucro_bruto": 2312.89
+  },
+  {
+   "produto": "LANCHES NATURAIS",
+   "qtd": 211.0,
+   "valor_venda": 2743.0,
+   "lucro_bruto": 2119.0
+  },
+  {
+   "produto": "LATAS SABORES",
+   "qtd": 368.0,
+   "valor_venda": 2609.11,
+   "lucro_bruto": 2110.33
+  },
+  {
+   "produto": "COPO DA FELICIDADE",
+   "qtd": 125.0,
+   "valor_venda": 2000.0,
+   "lucro_bruto": 1300.0
+  },
+  {
+   "produto": "GUARANA ANTARCTICA 1L",
+   "qtd": 159.0,
+   "valor_venda": 1907.69,
+   "lucro_bruto": 1696.22
+  },
+  {
+   "produto": "CAFÉ COADO GRANDE",
+   "qtd": 428.0,
+   "valor_venda": 1712.0,
+   "lucro_bruto": 1619.6
+  },
+  {
+   "produto": "H2OH",
+   "qtd": 211.0,
+   "valor_venda": 1688.0,
+   "lucro_bruto": 1348.02
+  },
+  {
+   "produto": "PASTEL CARNE",
+   "qtd": 121.0,
+   "valor_venda": 1572.86,
+   "lucro_bruto": 1076.86
+  },
+  {
+   "produto": "MINI LATA",
+   "qtd": 304.0,
+   "valor_venda": 1551.84,
+   "lucro_bruto": 1091.38
+  },
+  {
+   "produto": "ESPETINHO DO GABRIEL",
+   "qtd": 152.0,
+   "valor_venda": 1520.0,
+   "lucro_bruto": 1233.0
+  },
+  {
+   "produto": "SALADA DE FRUTA",
+   "qtd": 107.0,
+   "valor_venda": 1497.18,
+   "lucro_bruto": 1020.18
+  },
+  {
+   "produto": "BOLO DE POTE",
+   "qtd": 89.0,
+   "valor_venda": 1335.0,
+   "lucro_bruto": 948.0
+  },
+  {
+   "produto": "PÃO DE QUEIJO",
+   "qtd": 205.0,
+   "valor_venda": 1025.0,
+   "lucro_bruto": 944.16
+  },
+  {
+   "produto": "PASTELZINHO",
+   "qtd": 140.0,
+   "valor_venda": 979.74,
+   "lucro_bruto": 715.74
+  },
+  {
+   "produto": "ÁGUA",
+   "qtd": 314.0,
+   "valor_venda": 941.96,
+   "lucro_bruto": 654.84
+  },
+  {
+   "produto": "ENERGETICO",
+   "qtd": 76.0,
+   "valor_venda": 912.0,
+   "lucro_bruto": 562.78
+  },
+  {
+   "produto": "CONES TRUFADOS",
+   "qtd": 70.0,
+   "valor_venda": 840.0,
+   "lucro_bruto": 546.0
+  },
+  {
+   "produto": "CURAL",
+   "qtd": 68.0,
+   "valor_venda": 814.12,
+   "lucro_bruto": 424.12
+  },
+  {
+   "produto": "PASTEL FRANGO",
+   "qtd": 58.0,
+   "valor_venda": 754.0,
+   "lucro_bruto": 522.0
+  },
+  {
+   "produto": "PASTEL PIZZA",
+   "qtd": 53.0,
+   "valor_venda": 689.0,
+   "lucro_bruto": 417.0
+  },
+  {
+   "produto": "PASTEL CANASTRA",
+   "qtd": 52.0,
+   "valor_venda": 676.0,
+   "lucro_bruto": 444.0
+  },
+  {
+   "produto": "GUARANA ANTARCTICA 600ML",
+   "qtd": 67.0,
+   "valor_venda": 670.0,
+   "lucro_bruto": 521.2
+  },
+  {
+   "produto": "ÁGUA C/ GÁS",
+   "qtd": 189.0,
+   "valor_venda": 661.44,
+   "lucro_bruto": 493.56
+  },
+  {
+   "produto": "BOMBOM FERREIRO",
+   "qtd": 78.0,
+   "valor_venda": 624.0,
+   "lucro_bruto": 416.0
+  },
+  {
+   "produto": "PASTEL MUSSARELA",
+   "qtd": 47.0,
+   "valor_venda": 611.0,
+   "lucro_bruto": 347.0
+  },
+  {
+   "produto": "BROWINE",
+   "qtd": 39.0,
+   "valor_venda": 468.0,
+   "lucro_bruto": 357.5
+  },
+  {
+   "produto": "DEL VALLE LATA",
+   "qtd": 66.0,
+   "valor_venda": 404.0,
+   "lucro_bruto": 278.88
+  },
+  {
+   "produto": "PASTEL PALMITO",
+   "qtd": 31.0,
+   "valor_venda": 403.0,
+   "lucro_bruto": 227.0
+  },
+  {
+   "produto": "PASTEL COSTELA",
+   "qtd": 19.0,
+   "valor_venda": 399.0,
+   "lucro_bruto": 369.88
+  },
+  {
+   "produto": "SUCO KAPO",
+   "qtd": 96.0,
+   "valor_venda": 383.96,
+   "lucro_bruto": 360.35
+  },
+  {
+   "produto": "TAMPICO",
+   "qtd": 52.0,
+   "valor_venda": 364.0,
+   "lucro_bruto": 276.83
+  },
+  {
+   "produto": "PUDIM",
+   "qtd": 39.0,
+   "valor_venda": 350.91,
+   "lucro_bruto": 238.91
+  },
+  {
+   "produto": "CAFÉ COM LEITE",
+   "qtd": 40.0,
+   "valor_venda": 320.0,
+   "lucro_bruto": 212.18
+  },
+  {
+   "produto": "COOKIES",
+   "qtd": 26.0,
+   "valor_venda": 312.0,
+   "lucro_bruto": 186.0
+  },
+  {
+   "produto": "PÃO DE MEL",
+   "qtd": 24.0,
+   "valor_venda": 288.0,
+   "lucro_bruto": 176.0
+  },
+  {
+   "produto": "PASTEL CALABRESA",
+   "qtd": 17.0,
+   "valor_venda": 221.0,
+   "lucro_bruto": 125.0
+  },
+  {
+   "produto": "BOLO DO DIA",
+   "qtd": 39.0,
+   "valor_venda": 195.0,
+   "lucro_bruto": 187.41
+  },
+  {
+   "produto": "PASTEL BAURU",
+   "qtd": 14.0,
+   "valor_venda": 182.0,
+   "lucro_bruto": 126.0
+  },
+  {
+   "produto": "CAPUCCINO",
+   "qtd": 20.0,
+   "valor_venda": 180.0,
+   "lucro_bruto": 162.29
+  },
+  {
+   "produto": "PASTEL FRANGO ESPECIAL",
+   "qtd": 7.0,
+   "valor_venda": 161.0,
+   "lucro_bruto": 113.0
+  },
+  {
+   "produto": "PASTEL PIZZA ESPECIAL",
+   "qtd": 10.0,
+   "valor_venda": 160.0,
+   "lucro_bruto": 100.0
+  },
+  {
+   "produto": "GATORADE",
+   "qtd": 19.0,
+   "valor_venda": 152.0,
+   "lucro_bruto": 123.04
+  },
+  {
+   "produto": "CAPUCCINO COM CANELA",
+   "qtd": 16.0,
+   "valor_venda": 144.0,
+   "lucro_bruto": 144.0
+  },
+  {
+   "produto": "PASTEL CARNE ESPECIAL",
+   "qtd": 6.0,
+   "valor_venda": 138.0,
+   "lucro_bruto": 138.0
+  },
+  {
+   "produto": "H2O LATA",
+   "qtd": 22.0,
+   "valor_venda": 132.0,
+   "lucro_bruto": 82.86
+  },
+  {
+   "produto": "PASTEL MARGUERITA",
+   "qtd": 10.0,
+   "valor_venda": 130.0,
+   "lucro_bruto": 74.0
+  },
+  {
+   "produto": "PASTEL 3 QUEIJOS",
+   "qtd": 8.0,
+   "valor_venda": 120.0,
+   "lucro_bruto": 80.0
+  },
+  {
+   "produto": "SUCO ALIANÇA E TAMPICO PEQUENO",
+   "qtd": 22.0,
+   "valor_venda": 110.0,
+   "lucro_bruto": 79.31
+  },
+  {
+   "produto": "TRIDENT",
+   "qtd": 32.0,
+   "valor_venda": 96.0,
+   "lucro_bruto": 55.3
+  },
+  {
+   "produto": "PASTEL NUTELLA",
+   "qtd": 8.0,
+   "valor_venda": 91.66,
+   "lucro_bruto": 61.66
+  },
+  {
+   "produto": "ÁGUA DE COCO",
+   "qtd": 22.0,
+   "valor_venda": 88.0,
+   "lucro_bruto": 60.28
+  },
+  {
+   "produto": "DELL VALE CAÇULINHA",
+   "qtd": 25.0,
+   "valor_venda": 87.5,
+   "lucro_bruto": 65.15
+  },
+  {
+   "produto": "MUSSARELA ADICIONAL",
+   "qtd": 27.0,
+   "valor_venda": 81.0,
+   "lucro_bruto": 65.04
+  },
+  {
+   "produto": "CHÁ MATE LEÃO",
+   "qtd": 19.0,
+   "valor_venda": 76.0,
+   "lucro_bruto": 60.08
+  },
+  {
+   "produto": "CREAM CHEESE ADICIONAL",
+   "qtd": 24.0,
+   "valor_venda": 72.0,
+   "lucro_bruto": 56.7
+  },
+  {
+   "produto": "PÃO DE QUEIJO C/ FRANGO CAT",
+   "qtd": 6.0,
+   "valor_venda": 60.0,
+   "lucro_bruto": 60.0
+  },
+  {
+   "produto": "PASTEL BRIGADEIRO COM MORANGO",
+   "qtd": 4.0,
+   "valor_venda": 44.0,
+   "lucro_bruto": 44.0
+  },
+  {
+   "produto": "WHEY PRO",
+   "qtd": 4.0,
+   "valor_venda": 40.0,
+   "lucro_bruto": 40.0
+  },
+  {
+   "produto": "PASTEL BANANA, QUEIJO E CANELA",
+   "qtd": 3.0,
+   "valor_venda": 39.0,
+   "lucro_bruto": 39.0
+  },
+  {
+   "produto": "CHOCOMIL",
+   "qtd": 15.0,
+   "valor_venda": 37.5,
+   "lucro_bruto": 31.8
+  },
+  {
+   "produto": "BABALOO",
+   "qtd": 145.0,
+   "valor_venda": 36.24,
+   "lucro_bruto": 12.89
+  },
+  {
+   "produto": "CHEDDAR ADICIONAL",
+   "qtd": 12.0,
+   "valor_venda": 36.0,
+   "lucro_bruto": 27.6
+  },
+  {
+   "produto": "PACOQUINHA",
+   "qtd": 32.0,
+   "valor_venda": 32.0,
+   "lucro_bruto": 24.98
+  },
+  {
+   "produto": "BACON ADICIONAL",
+   "qtd": 9.0,
+   "valor_venda": 31.5,
+   "lucro_bruto": 30.3
+  },
+  {
+   "produto": "PASTEL NUTELLA COM MORANGO",
+   "qtd": 2.0,
+   "valor_venda": 30.0,
+   "lucro_bruto": 20.0
+  },
+  {
+   "produto": "PASTEL 2 QUEIJOS",
+   "qtd": 2.0,
+   "valor_venda": 28.0,
+   "lucro_bruto": 10.0
+  },
+  {
+   "produto": "BALA DE CHOCOLATE",
+   "qtd": 97.0,
+   "valor_venda": 24.25,
+   "lucro_bruto": 2.42
+  },
+  {
+   "produto": "CAFÉ COADO PEQUENO",
+   "qtd": 12.0,
+   "valor_venda": 24.0,
+   "lucro_bruto": 14.0
+  },
+  {
+   "produto": "CANASTRA ADICIONAL",
+   "qtd": 7.0,
+   "valor_venda": 21.0,
+   "lucro_bruto": 21.0
+  },
+  {
+   "produto": "MENTOS",
+   "qtd": 4.0,
+   "valor_venda": 16.0,
+   "lucro_bruto": 13.94
+  },
+  {
+   "produto": "PASTEL 4 QUEIJOS",
+   "qtd": 1.0,
+   "valor_venda": 16.0,
+   "lucro_bruto": 6.0
+  },
+  {
+   "produto": "PASTEL NUTELLA COM NINHO",
+   "qtd": 1.0,
+   "valor_venda": 15.0,
+   "lucro_bruto": 9.0
+  },
+  {
+   "produto": "AZEITONA ADICIONAL",
+   "qtd": 10.0,
+   "valor_venda": 15.0,
+   "lucro_bruto": 13.96
+  },
+  {
+   "produto": "HALLS",
+   "qtd": 6.0,
+   "valor_venda": 15.0,
+   "lucro_bruto": 12.44
+  },
+  {
+   "produto": "PASTEL DE VENTO",
+   "qtd": 2.0,
+   "valor_venda": 14.0,
+   "lucro_bruto": 9.0
+  },
+  {
+   "produto": "BALA FREGELLS SOLTA",
+   "qtd": 92.0,
+   "valor_venda": 13.8,
+   "lucro_bruto": 7.88
+  },
+  {
+   "produto": "PASTEL NUTELLA, NINHO E MORANGO",
+   "qtd": 1.0,
+   "valor_venda": 12.0,
+   "lucro_bruto": 5.0
+  },
+  {
+   "produto": "BOLO GELADO (PEDAÇO)",
+   "qtd": 1.0,
+   "valor_venda": 10.0,
+   "lucro_bruto": 10.0
+  },
+  {
+   "produto": "PALMITO ADICIONAL",
+   "qtd": 3.0,
+   "valor_venda": 9.0,
+   "lucro_bruto": 5.34
+  },
+  {
+   "produto": "PIRULITO EXPLOSÃO",
+   "qtd": 3.0,
+   "valor_venda": 9.0,
+   "lucro_bruto": 9.0
+  },
+  {
+   "produto": "CHOCOLATE QUENTE",
+   "qtd": 1.0,
+   "valor_venda": 9.0,
+   "lucro_bruto": 6.47
+  },
+  {
+   "produto": "MILHO ADICIONAL",
+   "qtd": 5.0,
+   "valor_venda": 7.5,
+   "lucro_bruto": 7.18
+  },
+  {
+   "produto": "PIRULITO",
+   "qtd": 15.0,
+   "valor_venda": 7.5,
+   "lucro_bruto": 5.25
+  },
+  {
+   "produto": "CALABRESA ADICIONAL",
+   "qtd": 1.0,
+   "valor_venda": 3.0,
+   "lucro_bruto": 3.0
+  },
+  {
+   "produto": "TOMATE ADICIONAL",
+   "qtd": 3.0,
+   "valor_venda": 3.0,
+   "lucro_bruto": 2.7
+  },
+  {
+   "produto": "CARNE ADICIONAL",
+   "qtd": 1.0,
+   "valor_venda": 3.0,
+   "lucro_bruto": 3.0
+  },
+  {
+   "produto": "FRANGO ADICIONAL",
+   "qtd": 1.0,
+   "valor_venda": 3.0,
+   "lucro_bruto": 3.0
+  }
+ ],
+ "footer": {
+  "Qtd. de Registros": 95.0,
+  "Estoque": -4398.74,
+  "Qtd. de Vendas": 18466.0,
+  "Valor Compra (R$)": 39665.25,
+  "Valor Venda (R$)": 169490.8,
+  "Lucro Bruto (R$)": 129825.55
+ }
+}

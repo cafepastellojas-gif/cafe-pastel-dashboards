@@ -1,0 +1,186 @@
+{
+ "products": [
+  {
+   "produto": "PASTÉIS PRONTOS",
+   "qtd": 2051.0,
+   "valor_venda": 18294.66,
+   "lucro_bruto": 8039.66
+  },
+  {
+   "produto": "LATAS SABORES",
+   "qtd": 564.0,
+   "valor_venda": 3948.0,
+   "lucro_bruto": 2098.08
+  },
+  {
+   "produto": "SALGADOS FRITOS JUNIOR",
+   "qtd": 381.0,
+   "valor_venda": 3429.0,
+   "lucro_bruto": 1905.0
+  },
+  {
+   "produto": "SALGADO DO CLEY NS",
+   "qtd": 379.0,
+   "valor_venda": 3411.0,
+   "lucro_bruto": 1705.5
+  },
+  {
+   "produto": "HAMBURGUERES",
+   "qtd": 217.0,
+   "valor_venda": 2604.0,
+   "lucro_bruto": 1302.0
+  },
+  {
+   "produto": "CAÇULINHA",
+   "qtd": 605.0,
+   "valor_venda": 2117.5,
+   "lucro_bruto": 1101.1
+  },
+  {
+   "produto": "EMPADAS",
+   "qtd": 172.0,
+   "valor_venda": 1720.0,
+   "lucro_bruto": 1066.4
+  },
+  {
+   "produto": "SUCO GARRAFINHA 500 ML",
+   "qtd": 134.0,
+   "valor_venda": 1608.0,
+   "lucro_bruto": 804.0
+  },
+  {
+   "produto": "SUCO GARRAFINHA 300 ML",
+   "qtd": 178.0,
+   "valor_venda": 1424.0,
+   "lucro_bruto": 712.0
+  },
+  {
+   "produto": "CAFÉ COADO",
+   "qtd": 353.0,
+   "valor_venda": 1059.0,
+   "lucro_bruto": 903.68
+  },
+  {
+   "produto": "PASTEL ASSADO e VARIADOS",
+   "qtd": 87.0,
+   "valor_venda": 870.0,
+   "lucro_bruto": 565.5
+  },
+  {
+   "produto": "GUARANA ANTARCTICA 1L",
+   "qtd": 65.0,
+   "valor_venda": 780.0,
+   "lucro_bruto": 726.05
+  },
+  {
+   "produto": "ÁGUA",
+   "qtd": 179.0,
+   "valor_venda": 537.0,
+   "lucro_bruto": 323.99
+  },
+  {
+   "produto": "COCA COLA DE 1 LITRO",
+   "qtd": 35.0,
+   "valor_venda": 420.0,
+   "lucro_bruto": 358.05
+  },
+  {
+   "produto": "COCA COLA 600ML",
+   "qtd": 34.0,
+   "valor_venda": 340.0,
+   "lucro_bruto": 170.68
+  },
+  {
+   "produto": "ÁGUA C/ GÁS",
+   "qtd": 78.0,
+   "valor_venda": 273.0,
+   "lucro_bruto": 94.38
+  },
+  {
+   "produto": "GUARANA ANTARCTICA 600ML",
+   "qtd": 22.0,
+   "valor_venda": 220.0,
+   "lucro_bruto": 114.62
+  },
+  {
+   "produto": "Energético",
+   "qtd": 16.0,
+   "valor_venda": 192.0,
+   "lucro_bruto": 48.16
+  },
+  {
+   "produto": "GATORATE",
+   "qtd": 22.0,
+   "valor_venda": 176.0,
+   "lucro_bruto": 72.82
+  },
+  {
+   "produto": "H20 - Limoneto",
+   "qtd": 21.0,
+   "valor_venda": 168.0,
+   "lucro_bruto": 69.51
+  },
+  {
+   "produto": "PACOQUINHA",
+   "qtd": 70.0,
+   "valor_venda": 70.0,
+   "lucro_bruto": 38.5
+  },
+  {
+   "produto": "BALA DE CHOCOLATE",
+   "qtd": 276.0,
+   "valor_venda": 69.0,
+   "lucro_bruto": 11.04
+  },
+  {
+   "produto": "HALLS FREEGELS",
+   "qtd": 17.0,
+   "valor_venda": 34.0,
+   "lucro_bruto": 8.5
+  },
+  {
+   "produto": "TRIDENT",
+   "qtd": 10.0,
+   "valor_venda": 30.0,
+   "lucro_bruto": 12.1
+  },
+  {
+   "produto": "PIRULITO",
+   "qtd": 34.0,
+   "valor_venda": 17.0,
+   "lucro_bruto": 7.48
+  },
+  {
+   "produto": "CHICLETE E BABALOO",
+   "qtd": 65.0,
+   "valor_venda": 16.25,
+   "lucro_bruto": 1.3
+  },
+  {
+   "produto": "BALAS ( MACIA, FREGELLS)",
+   "qtd": 103.0,
+   "valor_venda": 15.45,
+   "lucro_bruto": 8.24
+  },
+  {
+   "produto": "ESFIRRA",
+   "qtd": 1.0,
+   "valor_venda": 10.0,
+   "lucro_bruto": 4.5
+  },
+  {
+   "produto": "CAFÉ COM LEITE EXPRESSO",
+   "qtd": 1.0,
+   "valor_venda": 5.0,
+   "lucro_bruto": -14.99
+  }
+ ],
+ "footer": {
+  "Qtd. de Registros": 29.0,
+  "Estoque": -13655.0,
+  "Qtd. de Vendas": 6170.0,
+  "Valor Compra (R$)": 21600.01,
+  "Valor Venda (R$)": 43857.86,
+  "Lucro Bruto (R$)": 22257.85
+ }
+}

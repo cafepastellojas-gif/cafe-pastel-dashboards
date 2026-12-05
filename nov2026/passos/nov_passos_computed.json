@@ -1,0 +1,3448 @@
+{
+ "mes_entry": {
+  "mes": "nov",
+  "mes_label": "Novembro",
+  "mes_num": 11,
+  "receita_bruta": 120871.72,
+  "receita_liquida": 116640.75,
+  "despesa_total": 91343.69,
+  "resultado": 29528.03,
+  "margem": 0.2443,
+  "investimento_nova_loja": 0,
+  "cartao_total": 91170.75,
+  "dinheiro_total": 23490.0,
+  "voucher_total": 1980.0,
+  "estimado": false
+ },
+ "despesas_grupo_nov": [
+  {
+   "mes": "nov",
+   "grupo": "Pessoal (Salários/Vales/Extras)",
+   "valor": 12542.58
+  },
+  {
+   "mes": "nov",
+   "grupo": "Mercadoria (Salgados/Fornecedores)",
+   "valor": 46309.83
+  },
+  {
+   "mes": "nov",
+   "grupo": "Bebidas (Sucos/Água)",
+   "valor": 4605.5
+  },
+  {
+   "mes": "nov",
+   "grupo": "Insumos Diversos (Supermercado)",
+   "valor": 8850.09
+  },
+  {
+   "mes": "nov",
+   "grupo": "Bebidas (Cerveja/Refrigerante)",
+   "valor": 3902.92
+  },
+  {
+   "mes": "nov",
+   "grupo": "Estrutura (Aluguel/Energia/Internet)",
+   "valor": 4021.06
+  },
+  {
+   "mes": "nov",
+   "grupo": "Logística (Entregas/Frete/Viagens)",
+   "valor": 1127.6
+  },
+  {
+   "mes": "nov",
+   "grupo": "Manutenção e Estrutura Diversos",
+   "valor": 95.77
+  },
+  {
+   "mes": "nov",
+   "grupo": "Embalagens",
+   "valor": 957.5
+  },
+  {
+   "mes": "nov",
+   "grupo": "Fatura Cartão Empresarial",
+   "valor": 1377.3
+  },
+  {
+   "mes": "nov",
+   "grupo": "Marketing e Diversos",
+   "valor": 220.0
+  },
+  {
+   "mes": "nov",
+   "grupo": "Impostos e Encargos",
+   "valor": 6920.54
+  },
+  {
+   "mes": "nov",
+   "grupo": "Serviços Contábeis",
+   "valor": 413.0
+  }
+ ],
+ "daily_nov": [
+  {
+   "mes": "nov",
+   "data": "2026-11-01",
+   "dia": 1,
+   "receita": 1706.0,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-02",
+   "dia": 2,
+   "receita": 2960.5,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-03",
+   "dia": 3,
+   "receita": 4458.6,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-04",
+   "dia": 4,
+   "receita": 4732.75,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-05",
+   "dia": 5,
+   "receita": 4658.0,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-06",
+   "dia": 6,
+   "receita": 5536.5,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-07",
+   "dia": 7,
+   "receita": 7321.5,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-08",
+   "dia": 8,
+   "receita": 2575.0,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-09",
+   "dia": 9,
+   "receita": 4979.0,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-10",
+   "dia": 10,
+   "receita": 4539.9,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-11",
+   "dia": 11,
+   "receita": 3812.5,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-12",
+   "dia": 12,
+   "receita": 3646.5,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-13",
+   "dia": 13,
+   "receita": 14740.0,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-14",
+   "dia": 14,
+   "receita": 4643.0,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-15",
+   "dia": 15,
+   "receita": 1540.0,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-16",
+   "dia": 16,
+   "receita": 3035.5,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-17",
+   "dia": 17,
+   "receita": 2719.5,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-18",
+   "dia": 18,
+   "receita": 3264.7,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-19",
+   "dia": 19,
+   "receita": 4145.5,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-20",
+   "dia": 20,
+   "receita": 2581.3,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-21",
+   "dia": 21,
+   "receita": 3989.0,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-22",
+   "dia": 22,
+   "receita": 1333.0,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-23",
+   "dia": 23,
+   "receita": 2536.0,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-24",
+   "dia": 24,
+   "receita": 2956.5,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-25",
+   "dia": 25,
+   "receita": 2566.0,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-26",
+   "dia": 26,
+   "receita": 3447.4,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-27",
+   "dia": 27,
+   "receita": 3273.5,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-28",
+   "dia": 28,
+   "receita": 3884.1,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-29",
+   "dia": 29,
+   "receita": 1327.0,
+   "estimado": false
+  },
+  {
+   "mes": "nov",
+   "data": "2026-11-30",
+   "dia": 30,
+   "receita": 3732.0,
+   "estimado": false
+  }
+ ],
+ "produtos_nov": [
+  {
+   "mes": "nov",
+   "produto": "SALGADOS FRITOS (PADARIA ALVORADA)",
+   "qtd": 4387.0,
+   "valor_venda": 43870.0,
+   "lucro_bruto": 21935.0
+  },
+  {
+   "mes": "nov",
+   "produto": "PÃO DE QUEIJO (SR.ANDRÉ)",
+   "qtd": 1194.0,
+   "valor_venda": 13134.0,
+   "lucro_bruto": 7164.0
+  },
+  {
+   "mes": "nov",
+   "produto": "COXINHA DE COSTELA",
+   "qtd": 739.0,
+   "valor_venda": 8868.0,
+   "lucro_bruto": 4434.0
+  },
+  {
+   "mes": "nov",
+   "produto": "SUCOS VARIADOS SABORES",
+   "qtd": 709.0,
+   "valor_venda": 8508.0,
+   "lucro_bruto": 4431.25
+  },
+  {
+   "mes": "nov",
+   "produto": "SALGADOS ASSADOS (PADARIA ALVORADA)",
+   "qtd": 425.0,
+   "valor_venda": 4709.0,
+   "lucro_bruto": 2244.0
+  },
+  {
+   "mes": "nov",
+   "produto": "EMPADA",
+   "qtd": 370.0,
+   "valor_venda": 4070.0,
+   "lucro_bruto": 2220.0
+  },
+  {
+   "mes": "nov",
+   "produto": "TORTA DE FRANGO",
+   "qtd": 200.0,
+   "valor_venda": 2800.0,
+   "lucro_bruto": 1600.0
+  },
+  {
+   "mes": "nov",
+   "produto": "COCA LATA 350 ML",
+   "qtd": 385.0,
+   "valor_venda": 2735.0,
+   "lucro_bruto": 1569.85
+  },
+  {
+   "mes": "nov",
+   "produto": "CAÇULINHA",
+   "qtd": 702.0,
+   "valor_venda": 2483.5,
+   "lucro_bruto": 421.72
+  },
+  {
+   "mes": "nov",
+   "produto": "LATA SABORES",
+   "qtd": 315.0,
+   "valor_venda": 2216.0,
+   "lucro_bruto": -8708.2
+  },
+  {
+   "mes": "nov",
+   "produto": "GUARANA OU PEPSI DE 1 LITRO",
+   "qtd": 176.0,
+   "valor_venda": 2112.0,
+   "lucro_bruto": 1404.76
+  },
+  {
+   "mes": "nov",
+   "produto": "COCA/ FANTA/ SPRITE 600ML",
+   "qtd": 201.0,
+   "valor_venda": 2010.0,
+   "lucro_bruto": 995.1
+  },
+  {
+   "mes": "nov",
+   "produto": "ÁGUA SEM GÁS",
+   "qtd": 284.0,
+   "valor_venda": 852.0,
+   "lucro_bruto": 569.09
+  },
+  {
+   "mes": "nov",
+   "produto": "PASTEL DE PIZZA",
+   "qtd": 65.0,
+   "valor_venda": 845.0,
+   "lucro_bruto": 780.0
+  },
+  {
+   "mes": "nov",
+   "produto": "MINI LATA",
+   "qtd": 167.0,
+   "valor_venda": 840.0,
+   "lucro_bruto": 517.73
+  },
+  {
+   "mes": "nov",
+   "produto": "PASTEL DE CARNE",
+   "qtd": 56.0,
+   "valor_venda": 728.0,
+   "lucro_bruto": 308.0
+  },
+  {
+   "mes": "nov",
+   "produto": "H2O 500ML",
+   "qtd": 80.0,
+   "valor_venda": 640.0,
+   "lucro_bruto": 264.8
+  },
+  {
+   "mes": "nov",
+   "produto": "GUARANA DE 600 ML",
+   "qtd": 57.0,
+   "valor_venda": 570.0,
+   "lucro_bruto": 313.5
+  },
+  {
+   "mes": "nov",
+   "produto": "CANASTRA",
+   "qtd": 41.0,
+   "valor_venda": 533.0,
+   "lucro_bruto": 246.0
+  },
+  {
+   "mes": "nov",
+   "produto": "ÁGUA COM GÁS",
+   "qtd": 151.0,
+   "valor_venda": 528.5,
+   "lucro_bruto": 228.01
+  },
+  {
+   "mes": "nov",
+   "produto": "PASTEL DE FRANGO",
+   "qtd": 37.0,
+   "valor_venda": 481.0,
+   "lucro_bruto": 240.5
+  },
+  {
+   "mes": "nov",
+   "produto": "BOLO NO POTE",
+   "qtd": 32.0,
+   "valor_venda": 480.0,
+   "lucro_bruto": 160.0
+  },
+  {
+   "mes": "nov",
+   "produto": "COCA COLA CAÇULA",
+   "qtd": 119.0,
+   "valor_venda": 476.0,
+   "lucro_bruto": 120.19
+  },
+  {
+   "mes": "nov",
+   "produto": "DELL VALE LATA",
+   "qtd": 73.0,
+   "valor_venda": 450.0,
+   "lucro_bruto": 158.73
+  },
+  {
+   "mes": "nov",
+   "produto": "PASTEL DE MUSSARELA",
+   "qtd": 26.0,
+   "valor_venda": 338.0,
+   "lucro_bruto": 156.0
+  },
+  {
+   "mes": "nov",
+   "produto": "TAMPICO",
+   "qtd": 38.0,
+   "valor_venda": 266.0,
+   "lucro_bruto": 121.98
+  },
+  {
+   "mes": "nov",
+   "produto": "Gatorade",
+   "qtd": 32.0,
+   "valor_venda": 256.0,
+   "lucro_bruto": 105.92
+  },
+  {
+   "mes": "nov",
+   "produto": "LANCHES NATURAIS",
+   "qtd": 19.0,
+   "valor_venda": 247.0,
+   "lucro_bruto": 123.5
+  },
+  {
+   "mes": "nov",
+   "produto": "SUCO KAPO",
+   "qtd": 50.0,
+   "valor_venda": 200.0,
+   "lucro_bruto": 85.5
+  },
+  {
+   "mes": "nov",
+   "produto": "TRIDENT",
+   "qtd": 48.0,
+   "valor_venda": 192.0,
+   "lucro_bruto": 71.88
+  },
+  {
+   "mes": "nov",
+   "produto": "ENERGETICO",
+   "qtd": 16.0,
+   "valor_venda": 192.0,
+   "lucro_bruto": 48.46
+  },
+  {
+   "mes": "nov",
+   "produto": "CAFÉ COADO COPO CHEIO",
+   "qtd": 44.0,
+   "valor_venda": 176.0,
+   "lucro_bruto": 153.8
+  },
+  {
+   "mes": "nov",
+   "produto": "PASTEL DE PIZZA ESPECIAL",
+   "qtd": 11.0,
+   "valor_venda": 176.0,
+   "lucro_bruto": 66.0
+  },
+  {
+   "mes": "nov",
+   "produto": "GELADINHO GOURMERT",
+   "qtd": 21.0,
+   "valor_venda": 168.0,
+   "lucro_bruto": 168.0
+  },
+  {
+   "mes": "nov",
+   "produto": "H2O LATA",
+   "qtd": 20.0,
+   "valor_venda": 120.0,
+   "lucro_bruto": 60.2
+  },
+  {
+   "mes": "nov",
+   "produto": "CAFÉ COADO MEIO COPO",
+   "qtd": 53.0,
+   "valor_venda": 106.0,
+   "lucro_bruto": 100.17
+  },
+  {
+   "mes": "nov",
+   "produto": "PASTEL DE COSTELA",
+   "qtd": 5.0,
+   "valor_venda": 105.0,
+   "lucro_bruto": 45.0
+  },
+  {
+   "mes": "nov",
+   "produto": "PASTEL DE CALABRESA",
+   "qtd": 7.0,
+   "valor_venda": 91.0,
+   "lucro_bruto": 35.0
+  },
+  {
+   "mes": "nov",
+   "produto": "BUBALOO",
+   "qtd": 131.0,
+   "valor_venda": 65.5,
+   "lucro_bruto": 35.37
+  },
+  {
+   "mes": "nov",
+   "produto": "PASTEL DE PALMITO",
+   "qtd": 5.0,
+   "valor_venda": 65.0,
+   "lucro_bruto": 25.0
+  },
+  {
+   "mes": "nov",
+   "produto": "MUSSARELA ADICIONAL",
+   "qtd": 19.0,
+   "valor_venda": 57.0,
+   "lucro_bruto": 28.5
+  },
+  {
+   "mes": "nov",
+   "produto": "ÁGUA DE COCO",
+   "qtd": 14.0,
+   "valor_venda": 56.0,
+   "lucro_bruto": 18.34
+  },
+  {
+   "mes": "nov",
+   "produto": "PIRULITO PEQUENO",
+   "qtd": 110.0,
+   "valor_venda": 55.0,
+   "lucro_bruto": -1262.8
+  },
+  {
+   "mes": "nov",
+   "produto": "PIRULITO GRANDE",
+   "qtd": 51.0,
+   "valor_venda": 51.0,
+   "lucro_bruto": -608.53
+  },
+  {
+   "mes": "nov",
+   "produto": "CATUPIRY",
+   "qtd": 16.0,
+   "valor_venda": 48.0,
+   "lucro_bruto": 24.0
+  },
+  {
+   "mes": "nov",
+   "produto": "BALA DE CHOCOLATE",
+   "qtd": 124.0,
+   "valor_venda": 37.2,
+   "lucro_bruto": 0.0
+  },
+  {
+   "mes": "nov",
+   "produto": "CHOCOMIL OU TODDYINHO",
+   "qtd": 9.0,
+   "valor_venda": 36.0,
+   "lucro_bruto": 24.39
+  },
+  {
+   "mes": "nov",
+   "produto": "GUARANA DE 2 LITROS",
+   "qtd": 3.0,
+   "valor_venda": 36.0,
+   "lucro_bruto": 22.5
+  },
+  {
+   "mes": "nov",
+   "produto": "CREME CHEESE ADICIONAL",
+   "qtd": 12.0,
+   "valor_venda": 36.0,
+   "lucro_bruto": 18.0
+  },
+  {
+   "mes": "nov",
+   "produto": "MENTOS",
+   "qtd": 10.0,
+   "valor_venda": 35.0,
+   "lucro_bruto": 13.1
+  },
+  {
+   "mes": "nov",
+   "produto": "BOLO DO DIA",
+   "qtd": 7.0,
+   "valor_venda": 35.0,
+   "lucro_bruto": 17.5
+  },
+  {
+   "mes": "nov",
+   "produto": "BACON",
+   "qtd": 10.0,
+   "valor_venda": 35.0,
+   "lucro_bruto": 15.0
+  },
+  {
+   "mes": "nov",
+   "produto": "BALA MACIA",
+   "qtd": 163.0,
+   "valor_venda": 32.6,
+   "lucro_bruto": -1.63
+  },
+  {
+   "mes": "nov",
+   "produto": "CAFÉ COM LEITE ( PINGADO)",
+   "qtd": 4.0,
+   "valor_venda": 32.0,
+   "lucro_bruto": 16.0
+  },
+  {
+   "mes": "nov",
+   "produto": "PASTEL DE 4 QUEIJOS",
+   "qtd": 2.0,
+   "valor_venda": 32.0,
+   "lucro_bruto": 12.0
+  },
+  {
+   "mes": "nov",
+   "produto": "SUCO ALIANÇA",
+   "qtd": 7.0,
+   "valor_venda": 28.0,
+   "lucro_bruto": 8.47
+  },
+  {
+   "mes": "nov",
+   "produto": "PASTEL DE BAURU",
+   "qtd": 2.0,
+   "valor_venda": 26.0,
+   "lucro_bruto": 11.0
+  },
+  {
+   "mes": "nov",
+   "produto": "TRENTO",
+   "qtd": 6.0,
+   "valor_venda": 24.0,
+   "lucro_bruto": 18.06
+  },
+  {
+   "mes": "nov",
+   "produto": "TRENTO PEQUENO - CÓPIA",
+   "qtd": 11.0,
+   "valor_venda": 22.0,
+   "lucro_bruto": 11.0
+  },
+  {
+   "mes": "nov",
+   "produto": "HALLS",
+   "qtd": 7.0,
+   "valor_venda": 17.5,
+   "lucro_bruto": 4.97
+  },
+  {
+   "mes": "nov",
+   "produto": "NUTELLA COM NINHO",
+   "qtd": 1.0,
+   "valor_venda": 16.0,
+   "lucro_bruto": 16.0
+  },
+  {
+   "mes": "nov",
+   "produto": "CHÁ MATTE",
+   "qtd": 4.0,
+   "valor_venda": 16.0,
+   "lucro_bruto": 8.04
+  },
+  {
+   "mes": "nov",
+   "produto": "CHICLETES",
+   "qtd": 61.0,
+   "valor_venda": 15.25,
+   "lucro_bruto": -65.88
+  },
+  {
+   "mes": "nov",
+   "produto": "NUTELLA",
+   "qtd": 1.0,
+   "valor_venda": 15.0,
+   "lucro_bruto": 15.0
+  },
+  {
+   "mes": "nov",
+   "produto": "FRANGO ADICIONAL",
+   "qtd": 5.0,
+   "valor_venda": 15.0,
+   "lucro_bruto": 7.5
+  },
+  {
+   "mes": "nov",
+   "produto": "CANASTRA ADICIONAL",
+   "qtd": 5.0,
+   "valor_venda": 15.0,
+   "lucro_bruto": 7.5
+  },
+  {
+   "mes": "nov",
+   "produto": "Trufa UNICO",
+   "qtd": 3.0,
+   "valor_venda": 15.0,
+   "lucro_bruto": 6.0
+  },
+  {
+   "mes": "nov",
+   "produto": "PASTEL DE 2 QUEIJOS",
+   "qtd": 1.0,
+   "valor_venda": 14.0,
+   "lucro_bruto": 6.0
+  },
+  {
+   "mes": "nov",
+   "produto": "BANANA, QUEIJO E CANELA",
+   "qtd": 1.0,
+   "valor_venda": 14.0,
+   "lucro_bruto": 14.0
+  },
+  {
+   "mes": "nov",
+   "produto": "PASTEL DE MARGUERITA",
+   "qtd": 1.0,
+   "valor_venda": 13.0,
+   "lucro_bruto": 6.0
+  },
+  {
+   "mes": "nov",
+   "produto": "GUARANA DE 1,5 LITRO",
+   "qtd": 1.0,
+   "valor_venda": 10.0,
+   "lucro_bruto": 5.5
+  },
+  {
+   "mes": "nov",
+   "produto": "CAPUCCINO GELADO",
+   "qtd": 1.0,
+   "valor_venda": 10.0,
+   "lucro_bruto": 2.01
+  },
+  {
+   "mes": "nov",
+   "produto": "PRESSUNTO ADICIONAL",
+   "qtd": 4.0,
+   "valor_venda": 8.0,
+   "lucro_bruto": 4.0
+  },
+  {
+   "mes": "nov",
+   "produto": "ALFAJOR DE PRESTIGIO",
+   "qtd": 1.0,
+   "valor_venda": 8.0,
+   "lucro_bruto": 2.0
+  },
+  {
+   "mes": "nov",
+   "produto": "PASTEL DE VENTO",
+   "qtd": 1.0,
+   "valor_venda": 7.0,
+   "lucro_bruto": 4.0
+  },
+  {
+   "mes": "nov",
+   "produto": "DEL VALE CAÇULINHA",
+   "qtd": 2.0,
+   "valor_venda": 7.0,
+   "lucro_bruto": 4.02
+  },
+  {
+   "mes": "nov",
+   "produto": "CALABRESA ADICIONAL",
+   "qtd": 2.0,
+   "valor_venda": 6.0,
+   "lucro_bruto": 3.0
+  },
+  {
+   "mes": "nov",
+   "produto": "TRENTO PEQUENO",
+   "qtd": 3.0,
+   "valor_venda": 6.0,
+   "lucro_bruto": 3.0
+  },
+  {
+   "mes": "nov",
+   "produto": "MILHO ADICIONAL",
+   "qtd": 2.0,
+   "valor_venda": 3.0,
+   "lucro_bruto": 1.5
+  },
+  {
+   "mes": "nov",
+   "produto": "BALA SORTIDAS",
+   "qtd": 10.0,
+   "valor_venda": 2.0,
+   "lucro_bruto": -1.0
+  },
+  {
+   "mes": "nov",
+   "produto": "AZEITONA",
+   "qtd": 1.0,
+   "valor_venda": 1.5,
+   "lucro_bruto": 0.75
+  }
+ ],
+ "despesas_raw": [
+  {
+   "data": "01/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "EXTRA",
+   "sangria": 240.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 240.0
+  },
+  {
+   "data": "02/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "EXTRA",
+   "sangria": 120.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 120.0
+  },
+  {
+   "data": "02/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "FERIADO",
+   "sangria": 150.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 150.0
+  },
+  {
+   "data": "02/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": null,
+   "pix": 475.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 475.0
+  },
+  {
+   "data": "02/11/2026",
+   "categoria": "PATRICK",
+   "descricao": "SUCOS NATURAIS",
+   "sangria": null,
+   "pix": 380.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 380.0
+  },
+  {
+   "data": "02/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "TORTA",
+   "sangria": null,
+   "pix": 150.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 150.0
+  },
+  {
+   "data": "02/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 20.99,
+   "dinheiro": null,
+   "total": 20.99
+  },
+  {
+   "data": "02/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 10.99,
+   "dinheiro": null,
+   "total": 10.99
+  },
+  {
+   "data": "02/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 363.59,
+   "dinheiro": null,
+   "total": 363.59
+  },
+  {
+   "data": "02/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 130.03,
+   "dinheiro": null,
+   "total": 130.03
+  },
+  {
+   "data": "03/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PADARIA ALVORADA",
+   "sangria": null,
+   "pix": 5967.11,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 5967.11
+  },
+  {
+   "data": "03/11/2026",
+   "categoria": "AMBEV",
+   "descricao": "BEBIDAS",
+   "sangria": null,
+   "pix": 534.9,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 534.9
+  },
+  {
+   "data": "03/11/2026",
+   "categoria": "INTERNET",
+   "descricao": "LOJA",
+   "sangria": null,
+   "pix": 143.26,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 143.26
+  },
+  {
+   "data": "03/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "EMPADAS",
+   "sangria": null,
+   "pix": 405.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 405.0
+  },
+  {
+   "data": "03/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "TORTA",
+   "sangria": null,
+   "pix": 420.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 420.0
+  },
+  {
+   "data": "03/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 40.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 40.0
+  },
+  {
+   "data": "03/11/2026",
+   "categoria": "UTILIDADES",
+   "descricao": "XEROX",
+   "sangria": 15.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 15.0
+  },
+  {
+   "data": "03/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 381.84,
+   "dinheiro": null,
+   "total": 381.84
+  },
+  {
+   "data": "03/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": null,
+   "pix": 200.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 200.0
+  },
+  {
+   "data": "03/11/2026",
+   "categoria": "PATRICK",
+   "descricao": "SUCOS NATURAIS",
+   "sangria": null,
+   "pix": 252.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 252.0
+  },
+  {
+   "data": "03/11/2026",
+   "categoria": "GAS",
+   "descricao": "RICARDO",
+   "sangria": null,
+   "pix": 105.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 105.0
+  },
+  {
+   "data": "03/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 24.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 24.0
+  },
+  {
+   "data": "04/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 56.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 56.0
+  },
+  {
+   "data": "04/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": 4.9,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 4.9
+  },
+  {
+   "data": "04/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": null,
+   "pix": 325.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 325.0
+  },
+  {
+   "data": "04/11/2026",
+   "categoria": "PATRICK",
+   "descricao": "SUCOS NATURAIS",
+   "sangria": null,
+   "pix": 168.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 168.0
+  },
+  {
+   "data": "04/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 484.02,
+   "dinheiro": null,
+   "total": 484.02
+  },
+  {
+   "data": "04/11/2026",
+   "categoria": "INTERNET",
+   "descricao": "LOJA",
+   "sangria": null,
+   "pix": 146.18,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 146.18
+  },
+  {
+   "data": "04/11/2026",
+   "categoria": "EMBALAGEM",
+   "descricao": "MINEIRINHA",
+   "sangria": null,
+   "pix": 302.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 302.0
+  },
+  {
+   "data": "04/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 16.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 16.0
+  },
+  {
+   "data": "05/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 40.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 40.0
+  },
+  {
+   "data": "05/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 12.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 12.0
+  },
+  {
+   "data": "05/11/2026",
+   "categoria": "PATRICK",
+   "descricao": "SUCOS NATURAIS",
+   "sangria": null,
+   "pix": 304.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 304.0
+  },
+  {
+   "data": "05/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": null,
+   "pix": 225.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 225.0
+  },
+  {
+   "data": "05/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": 55.62,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 55.62
+  },
+  {
+   "data": "05/11/2026",
+   "categoria": "PASSOS",
+   "descricao": "CARNE",
+   "sangria": null,
+   "pix": 83.8,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 83.8
+  },
+  {
+   "data": "05/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 208.5,
+   "dinheiro": null,
+   "total": 208.5
+  },
+  {
+   "data": "05/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "IRANEIDE",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": 1113.0,
+   "total": 1113.0
+  },
+  {
+   "data": "05/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "EURICO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": 864.5,
+   "total": 864.5
+  },
+  {
+   "data": "05/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "CECILIA",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": 1245.0,
+   "total": 1245.0
+  },
+  {
+   "data": "05/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "MILENA",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": 1160.5,
+   "total": 1160.5
+  },
+  {
+   "data": "05/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 24.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 24.0
+  },
+  {
+   "data": "06/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "DOUGLAS AUDITORIA",
+   "sangria": null,
+   "pix": 1000.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 1000.0
+  },
+  {
+   "data": "06/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 32.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 32.0
+  },
+  {
+   "data": "06/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": 16.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 16.0
+  },
+  {
+   "data": "06/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": null,
+   "pix": 300.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 300.0
+  },
+  {
+   "data": "06/11/2026",
+   "categoria": "PATRICK",
+   "descricao": "SUCOS NATURAIS",
+   "sangria": null,
+   "pix": 270.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 270.0
+  },
+  {
+   "data": "06/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 82.38,
+   "dinheiro": null,
+   "total": 82.38
+  },
+  {
+   "data": "06/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 207.85,
+   "dinheiro": null,
+   "total": 207.85
+  },
+  {
+   "data": "07/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": 39.5,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 39.5
+  },
+  {
+   "data": "07/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 16.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 16.0
+  },
+  {
+   "data": "07/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": 600.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 600.0
+  },
+  {
+   "data": "07/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 148.64,
+   "dinheiro": null,
+   "total": 148.64
+  },
+  {
+   "data": "07/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 464.24,
+   "dinheiro": null,
+   "total": 464.24
+  },
+  {
+   "data": "07/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 50.6,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 50.6
+  },
+  {
+   "data": "07/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "EXTRA",
+   "sangria": 120.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 120.0
+  },
+  {
+   "data": "08/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "EXTRA",
+   "sangria": 240.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 240.0
+  },
+  {
+   "data": "08/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": null,
+   "pix": 125.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 125.0
+  },
+  {
+   "data": "08/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PADARIA ALVORADA",
+   "sangria": null,
+   "pix": 6421.78,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 6421.78
+  },
+  {
+   "data": "09/11/2026",
+   "categoria": "CARTAO",
+   "descricao": "SICREDI",
+   "sangria": null,
+   "pix": 1026.51,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 1026.51
+  },
+  {
+   "data": "09/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 32.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 32.0
+  },
+  {
+   "data": "09/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": 10.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 10.0
+  },
+  {
+   "data": "09/11/2026",
+   "categoria": "QUEIJO",
+   "descricao": "CANASTRA",
+   "sangria": null,
+   "pix": 43.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 43.0
+  },
+  {
+   "data": "09/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": null,
+   "pix": 350.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 350.0
+  },
+  {
+   "data": "09/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": 172.08,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 172.08
+  },
+  {
+   "data": "09/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 555.63,
+   "dinheiro": null,
+   "total": 555.63
+  },
+  {
+   "data": "09/11/2026",
+   "categoria": "AMBEV",
+   "descricao": "BEBIDAS",
+   "sangria": null,
+   "pix": 1013.14,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 1013.14
+  },
+  {
+   "data": "09/11/2026",
+   "categoria": "MARKETING",
+   "descricao": "JOAO",
+   "sangria": null,
+   "pix": 220.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 220.0
+  },
+  {
+   "data": "09/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 16.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 16.0
+  },
+  {
+   "data": "09/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": 29.8,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 29.8
+  },
+  {
+   "data": "10/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 56.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 56.0
+  },
+  {
+   "data": "10/11/2026",
+   "categoria": "PASSOS",
+   "descricao": "CARNE",
+   "sangria": null,
+   "pix": 86.9,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 86.9
+  },
+  {
+   "data": "10/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": 57.07,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 57.07
+  },
+  {
+   "data": "10/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 276.55,
+   "dinheiro": null,
+   "total": 276.55
+  },
+  {
+   "data": "10/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": 106.2,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 106.2
+  },
+  {
+   "data": "10/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "TORTA",
+   "sangria": null,
+   "pix": 420.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 420.0
+  },
+  {
+   "data": "10/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "EMPADAS",
+   "sangria": null,
+   "pix": 675.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 675.0
+  },
+  {
+   "data": "10/11/2026",
+   "categoria": "ALUGUEL",
+   "descricao": "LOJA",
+   "sangria": null,
+   "pix": 3000.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 3000.0
+  },
+  {
+   "data": "10/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": null,
+   "pix": 200.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 200.0
+  },
+  {
+   "data": "10/11/2026",
+   "categoria": "PATRICK",
+   "descricao": "SUCOS NATURAIS",
+   "sangria": null,
+   "pix": 258.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 258.0
+  },
+  {
+   "data": "10/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 8.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 8.0
+  },
+  {
+   "data": "10/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": 6.7,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 6.7
+  },
+  {
+   "data": "10/11/2026",
+   "categoria": "INTERNET",
+   "descricao": "LOJA PAGOU ?",
+   "sangria": 50.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 50.0
+  },
+  {
+   "data": "11/11/2026",
+   "categoria": "EMBALAGEM",
+   "descricao": "MINEIRINHA",
+   "sangria": null,
+   "pix": 200.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 200.0
+  },
+  {
+   "data": "11/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 48.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 48.0
+  },
+  {
+   "data": "11/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 18.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 18.0
+  },
+  {
+   "data": "11/11/2026",
+   "categoria": "PATRICK",
+   "descricao": "SUCOS NATURAIS",
+   "sangria": null,
+   "pix": 252.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 252.0
+  },
+  {
+   "data": "11/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": null,
+   "pix": 275.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 275.0
+  },
+  {
+   "data": "11/11/2026",
+   "categoria": "MARCELE",
+   "descricao": "BOLO NO POTE",
+   "sangria": null,
+   "pix": 150.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 150.0
+  },
+  {
+   "data": "11/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 193.46,
+   "dinheiro": null,
+   "total": 193.46
+  },
+  {
+   "data": "11/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 303.78,
+   "dinheiro": null,
+   "total": 303.78
+  },
+  {
+   "data": "11/11/2026",
+   "categoria": "PASSOS",
+   "descricao": "CARNE",
+   "sangria": null,
+   "pix": 49.52,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 49.52
+  },
+  {
+   "data": "12/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 42.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 42.0
+  },
+  {
+   "data": "12/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": 21.9,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 21.9
+  },
+  {
+   "data": "12/11/2026",
+   "categoria": "PATRICK",
+   "descricao": "SUCOS NATURAIS",
+   "sangria": null,
+   "pix": 68.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 68.0
+  },
+  {
+   "data": "12/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": null,
+   "pix": 175.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 175.0
+  },
+  {
+   "data": "12/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 71.76,
+   "dinheiro": null,
+   "total": 71.76
+  },
+  {
+   "data": "12/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 103.23,
+   "dinheiro": null,
+   "total": 103.23
+  },
+  {
+   "data": "12/11/2026",
+   "categoria": "MASSA",
+   "descricao": "PASTEL",
+   "sangria": null,
+   "pix": 248.9,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 248.9
+  },
+  {
+   "data": "12/11/2026",
+   "categoria": "ALUGUEL",
+   "descricao": "TRAILER GUARDADO",
+   "sangria": null,
+   "pix": 380.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 380.0
+  },
+  {
+   "data": "13/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 16.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 16.0
+  },
+  {
+   "data": "13/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": 1.15,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 1.15
+  },
+  {
+   "data": "13/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 27.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 27.0
+  },
+  {
+   "data": "14/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 32.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 32.0
+  },
+  {
+   "data": "14/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": 8.95,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 8.95
+  },
+  {
+   "data": "13/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": null,
+   "pix": 200.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 200.0
+  },
+  {
+   "data": "13/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": 408.63,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 408.63
+  },
+  {
+   "data": "14/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": null,
+   "pix": 300.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 300.0
+  },
+  {
+   "data": "14/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 97.96,
+   "dinheiro": null,
+   "total": 97.96
+  },
+  {
+   "data": "14/11/2026",
+   "categoria": "LUIS",
+   "descricao": "SUCOS NATURAIS",
+   "sangria": null,
+   "pix": 407.5,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 407.5
+  },
+  {
+   "data": "14/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 84.15,
+   "dinheiro": null,
+   "total": 84.15
+  },
+  {
+   "data": "14/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "EXTRA",
+   "sangria": 120.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 120.0
+  },
+  {
+   "data": "14/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 34.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 34.0
+  },
+  {
+   "data": "14/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": 32.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 32.0
+  },
+  {
+   "data": "15/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": null,
+   "pix": 100.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 100.0
+  },
+  {
+   "data": "15/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "EXTRA",
+   "sangria": 120.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 120.0
+  },
+  {
+   "data": "15/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PADARIA ALVORADA",
+   "sangria": null,
+   "pix": 8596.92,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 8596.92
+  },
+  {
+   "data": "16/11/2026",
+   "categoria": "AMBEV",
+   "descricao": "BEBIDAS",
+   "sangria": null,
+   "pix": 1042.42,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 1042.42
+  },
+  {
+   "data": "16/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": 498.28,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 498.25
+  },
+  {
+   "data": "16/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 32.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 32.0
+  },
+  {
+   "data": "16/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": null,
+   "pix": 175.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 175.0
+  },
+  {
+   "data": "16/11/2026",
+   "categoria": "PATRICK",
+   "descricao": "SUCOS NATURAIS",
+   "sangria": null,
+   "pix": 556.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 556.0
+  },
+  {
+   "data": "17/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "TORTA",
+   "sangria": null,
+   "pix": 420.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 420.0
+  },
+  {
+   "data": "17/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 6.42,
+   "dinheiro": null,
+   "total": 6.42
+  },
+  {
+   "data": "17/11/2026",
+   "categoria": "QUEIJO",
+   "descricao": "CANASTRA",
+   "sangria": null,
+   "pix": 42.5,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 42.5
+  },
+  {
+   "data": "17/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "EMPADAS",
+   "sangria": null,
+   "pix": 597.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 597.0
+  },
+  {
+   "data": "17/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 24.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 24.0
+  },
+  {
+   "data": "17/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": 14.9,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 14.9
+  },
+  {
+   "data": "17/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 87.99,
+   "dinheiro": null,
+   "total": 87.99
+  },
+  {
+   "data": "17/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 25.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 25.0
+  },
+  {
+   "data": "18/11/2026",
+   "categoria": "PASSOS",
+   "descricao": "CARNE",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 64.27,
+   "dinheiro": null,
+   "total": 64.27
+  },
+  {
+   "data": "18/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": null,
+   "pix": 275.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 275.0
+  },
+  {
+   "data": "18/11/2026",
+   "categoria": "EMBALAGEM",
+   "descricao": "MINEIRINHA",
+   "sangria": 31.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 31.0
+  },
+  {
+   "data": "18/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": 53.15,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 53.15
+  },
+  {
+   "data": "18/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 18.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 18.0
+  },
+  {
+   "data": "19/11/2026",
+   "categoria": "FGTS",
+   "descricao": "FUNCIONARIOS",
+   "sangria": null,
+   "pix": 313.78,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 313.78
+  },
+  {
+   "data": "19/11/2026",
+   "categoria": "INSS",
+   "descricao": "RECEITA",
+   "sangria": null,
+   "pix": 660.98,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 660.98
+  },
+  {
+   "data": "19/11/2026",
+   "categoria": "CONTABILIDADE",
+   "descricao": "HONORARIOS",
+   "sangria": null,
+   "pix": 413.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 413.0
+  },
+  {
+   "data": "19/11/2026",
+   "categoria": "SISTEMA",
+   "descricao": "LOJA",
+   "sangria": null,
+   "pix": 196.62,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 196.62
+  },
+  {
+   "data": "19/11/2026",
+   "categoria": "PATRICK",
+   "descricao": "SUCOS NATURAIS",
+   "sangria": null,
+   "pix": 410.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 410.0
+  },
+  {
+   "data": "19/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "VALE CECILIA",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": 800.0,
+   "total": 800.0
+  },
+  {
+   "data": "19/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "VALE MILENA",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": 760.0,
+   "total": 760.0
+  },
+  {
+   "data": "19/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "VALE EURICO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": 760.0,
+   "total": 760.0
+  },
+  {
+   "data": "19/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "VALE IRANEIDE",
+   "sangria": 209.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": 560.0,
+   "total": 768.89
+  },
+  {
+   "data": "19/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": 31.9,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 31.9
+  },
+  {
+   "data": "19/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 40.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 40.0
+  },
+  {
+   "data": "19/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": null,
+   "pix": 561.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 561.0
+  },
+  {
+   "data": "19/11/2026",
+   "categoria": "PATRICK",
+   "descricao": "SUCOS NATURAIS",
+   "sangria": null,
+   "pix": 186.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 186.0
+  },
+  {
+   "data": "19/11/2026",
+   "categoria": "EMBALAGEM",
+   "descricao": "MINEIRINHA",
+   "sangria": null,
+   "pix": 184.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 184.0
+  },
+  {
+   "data": "19/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 420.64,
+   "dinheiro": null,
+   "total": 420.64
+  },
+  {
+   "data": "19/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 40.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 40.0
+  },
+  {
+   "data": "20/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "FERIADO",
+   "sangria": 75.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 75.0
+  },
+  {
+   "data": "20/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "EXTRA",
+   "sangria": 120.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 120.0
+  },
+  {
+   "data": "20/11/2026",
+   "categoria": "MARCELE",
+   "descricao": "BOLO NO POTE",
+   "sangria": null,
+   "pix": 140.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 140.0
+  },
+  {
+   "data": "21/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 56.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 56.0
+  },
+  {
+   "data": "21/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": null,
+   "pix": 314.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 314.0
+  },
+  {
+   "data": "21/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 71.88,
+   "dinheiro": null,
+   "total": 71.88
+  },
+  {
+   "data": "21/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 395.74,
+   "dinheiro": null,
+   "total": 395.74
+  },
+  {
+   "data": "21/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 26.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 26.0
+  },
+  {
+   "data": "22/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "EXTRA",
+   "sangria": 150.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 150.0
+  },
+  {
+   "data": "22/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "EXTRA",
+   "sangria": null,
+   "pix": 240.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 240.0
+  },
+  {
+   "data": "23/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PADARIA ALVORADA",
+   "sangria": null,
+   "pix": 7820.42,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 7820.42
+  },
+  {
+   "data": "23/11/2026",
+   "categoria": "AMBEV",
+   "descricao": "BEBIDAS",
+   "sangria": null,
+   "pix": 679.97,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 679.97
+  },
+  {
+   "data": "23/11/2026",
+   "categoria": "IMPOSTO",
+   "descricao": "SOBRE VENDAS",
+   "sangria": null,
+   "pix": 5945.78,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 5945.78
+  },
+  {
+   "data": "23/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 25.47,
+   "dinheiro": null,
+   "total": 25.47
+  },
+  {
+   "data": "23/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 245.33,
+   "dinheiro": null,
+   "total": 245.33
+  },
+  {
+   "data": "23/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": null,
+   "pix": 275.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 275.0
+  },
+  {
+   "data": "23/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 8.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 8.0
+  },
+  {
+   "data": "24/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": 74.33,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 74.33
+  },
+  {
+   "data": "24/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "TORTA",
+   "sangria": null,
+   "pix": 420.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 420.0
+  },
+  {
+   "data": "24/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "EMPADAS",
+   "sangria": null,
+   "pix": 405.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 405.0
+  },
+  {
+   "data": "24/11/2026",
+   "categoria": "SEGURO DE VIDA",
+   "descricao": "FUNCIONARIOS",
+   "sangria": null,
+   "pix": 80.77,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 80.77
+  },
+  {
+   "data": "24/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 40.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 40.0
+  },
+  {
+   "data": "24/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": 4.88,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 4.88
+  },
+  {
+   "data": "24/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": null,
+   "pix": 175.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 175.0
+  },
+  {
+   "data": "25/11/2026",
+   "categoria": "PATRICK",
+   "descricao": "SUCOS NATURAIS",
+   "sangria": null,
+   "pix": 660.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 660.0
+  },
+  {
+   "data": "24/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 10.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 10.0
+  },
+  {
+   "data": "25/11/2026",
+   "categoria": "EMBALAGEM",
+   "descricao": "MINEIRINHA",
+   "sangria": null,
+   "pix": 240.5,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 240.5
+  },
+  {
+   "data": "25/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 34.72,
+   "dinheiro": null,
+   "total": 34.72
+  },
+  {
+   "data": "25/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 261.29,
+   "dinheiro": null,
+   "total": 261.29
+  },
+  {
+   "data": "25/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": null,
+   "pix": 200.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 200.0
+  },
+  {
+   "data": "25/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 32.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 32.0
+  },
+  {
+   "data": "26/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 32.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 32.0
+  },
+  {
+   "data": "26/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": null,
+   "pix": 225.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 225.0
+  },
+  {
+   "data": "26/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": 27.59,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 27.59
+  },
+  {
+   "data": "26/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "MART MINAS",
+   "sangria": null,
+   "pix": 163.24,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 163.24
+  },
+  {
+   "data": "29/11/2026",
+   "categoria": "CARTAO",
+   "descricao": "ITAU",
+   "sangria": null,
+   "pix": 350.79,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 350.79
+  },
+  {
+   "data": "27/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": 9.2,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 9.2
+  },
+  {
+   "data": "27/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": 38.44,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 38.44
+  },
+  {
+   "data": "27/11/2026",
+   "categoria": "PATRICK",
+   "descricao": "SUCOS NATURAIS",
+   "sangria": null,
+   "pix": 240.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 240.0
+  },
+  {
+   "data": "27/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": null,
+   "pix": 200.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 200.0
+  },
+  {
+   "data": "27/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": 410.42,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 410.42
+  },
+  {
+   "data": "27/11/2026",
+   "categoria": "PASSOS",
+   "descricao": "CARNE",
+   "sangria": null,
+   "pix": 60.61,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 60.61
+  },
+  {
+   "data": "28/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 40.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 40.0
+  },
+  {
+   "data": "28/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": null,
+   "pix": 250.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 250.0
+  },
+  {
+   "data": "28/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 125.58,
+   "dinheiro": null,
+   "total": 125.58
+  },
+  {
+   "data": "28/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 18.98,
+   "dinheiro": null,
+   "total": 18.98
+  },
+  {
+   "data": "28/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 174.43,
+   "dinheiro": null,
+   "total": 174.43
+  },
+  {
+   "data": "28/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 18.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 18.0
+  },
+  {
+   "data": "28/11/2026",
+   "categoria": "EXAME",
+   "descricao": "MILENA",
+   "sangria": 30.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 30.0
+  },
+  {
+   "data": "28/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "ADIANTAMENTO MILENA",
+   "sangria": 20.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 20.0
+  },
+  {
+   "data": "28/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "EXTRA",
+   "sangria": 120.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 120.0
+  },
+  {
+   "data": "29/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "EXTRA",
+   "sangria": 120.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 120.0
+  },
+  {
+   "data": "29/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": null,
+   "pix": 125.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 125.0
+  },
+  {
+   "data": "30/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PADARIA ALVORADA",
+   "sangria": null,
+   "pix": 5907.6,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 5907.6
+  },
+  {
+   "data": "30/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "CECILIA",
+   "sangria": null,
+   "pix": 250.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 250.0
+  },
+  {
+   "data": "30/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "IRANEIDE",
+   "sangria": null,
+   "pix": 968.19,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 968.19
+  },
+  {
+   "data": "30/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "MILENA",
+   "sangria": 130.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": 500.0,
+   "total": 630.0
+  },
+  {
+   "data": "30/11/2026",
+   "categoria": "FUNCIONARIO",
+   "descricao": "EURICO",
+   "sangria": null,
+   "pix": 237.5,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 237.5
+  },
+  {
+   "data": "30/11/2026",
+   "categoria": "PATRICK",
+   "descricao": "SUCOS NATURAIS",
+   "sangria": null,
+   "pix": 194.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 194.0
+  },
+  {
+   "data": "30/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 367.85,
+   "dinheiro": null,
+   "total": 367.85
+  },
+  {
+   "data": "30/11/2026",
+   "categoria": "AMBEV",
+   "descricao": "BEBIDAS",
+   "sangria": null,
+   "pix": 632.49,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 632.49
+  },
+  {
+   "data": "30/11/2026",
+   "categoria": "SALGADO",
+   "descricao": "PAO DE QUEIJO",
+   "sangria": null,
+   "pix": 175.0,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 175.0
+  },
+  {
+   "data": "30/11/2026",
+   "categoria": "SUPERMERCADO",
+   "descricao": "INSUMO",
+   "sangria": null,
+   "pix": null,
+   "credito": null,
+   "debito": 41.88,
+   "dinheiro": null,
+   "total": 41.88
+  },
+  {
+   "data": "30/11/2026",
+   "categoria": "ENTREGA",
+   "descricao": "MOTO",
+   "sangria": 47.0,
+   "pix": null,
+   "credito": null,
+   "debito": null,
+   "dinheiro": null,
+   "total": 47.0
+  }
+ ],
+ "grupos_map": {
+  "01/11/2026|FUNCIONARIO|EXTRA|240.0": "Pessoal (Salários/Vales/Extras)",
+  "02/11/2026|FUNCIONARIO|EXTRA|120.0": "Pessoal (Salários/Vales/Extras)",
+  "02/11/2026|FUNCIONARIO|FERIADO|150.0": "Pessoal (Salários/Vales/Extras)",
+  "02/11/2026|SALGADO|PAO DE QUEIJO|475.0": "Mercadoria (Salgados/Fornecedores)",
+  "02/11/2026|PATRICK|SUCOS NATURAIS|380.0": "Bebidas (Sucos/Água)",
+  "02/11/2026|SALGADO|TORTA|150.0": "Mercadoria (Salgados/Fornecedores)",
+  "02/11/2026|SUPERMERCADO|INSUMO|20.99": "Insumos Diversos (Supermercado)",
+  "02/11/2026|SUPERMERCADO|INSUMO|10.99": "Insumos Diversos (Supermercado)",
+  "02/11/2026|SUPERMERCADO|INSUMO|363.59": "Insumos Diversos (Supermercado)",
+  "02/11/2026|SUPERMERCADO|INSUMO|130.03": "Insumos Diversos (Supermercado)",
+  "03/11/2026|SALGADO|PADARIA ALVORADA|5967.11": "Mercadoria (Salgados/Fornecedores)",
+  "03/11/2026|AMBEV|BEBIDAS|534.9": "Bebidas (Cerveja/Refrigerante)",
+  "03/11/2026|INTERNET|LOJA|143.26": "Estrutura (Aluguel/Energia/Internet)",
+  "03/11/2026|SALGADO|EMPADAS|405.0": "Mercadoria (Salgados/Fornecedores)",
+  "03/11/2026|SALGADO|TORTA|420.0": "Mercadoria (Salgados/Fornecedores)",
+  "03/11/2026|ENTREGA|MOTO|40.0": "Logística (Entregas/Frete/Viagens)",
+  "03/11/2026|UTILIDADES|XEROX|15.0": "Manutenção e Estrutura Diversos",
+  "03/11/2026|SUPERMERCADO|INSUMO|381.84": "Insumos Diversos (Supermercado)",
+  "03/11/2026|SALGADO|PAO DE QUEIJO|200.0": "Mercadoria (Salgados/Fornecedores)",
+  "03/11/2026|PATRICK|SUCOS NATURAIS|252.0": "Bebidas (Sucos/Água)",
+  "03/11/2026|GAS|RICARDO|105.0": "Estrutura (Aluguel/Energia/Internet)",
+  "03/11/2026|ENTREGA|MOTO|24.0": "Logística (Entregas/Frete/Viagens)",
+  "04/11/2026|ENTREGA|MOTO|56.0": "Logística (Entregas/Frete/Viagens)",
+  "04/11/2026|SUPERMERCADO|INSUMO|4.9": "Insumos Diversos (Supermercado)",
+  "04/11/2026|SALGADO|PAO DE QUEIJO|325.0": "Mercadoria (Salgados/Fornecedores)",
+  "04/11/2026|PATRICK|SUCOS NATURAIS|168.0": "Bebidas (Sucos/Água)",
+  "04/11/2026|SUPERMERCADO|INSUMO|484.02": "Insumos Diversos (Supermercado)",
+  "04/11/2026|INTERNET|LOJA|146.18": "Estrutura (Aluguel/Energia/Internet)",
+  "04/11/2026|EMBALAGEM|MINEIRINHA|302.0": "Embalagens",
+  "04/11/2026|ENTREGA|MOTO|16.0": "Logística (Entregas/Frete/Viagens)",
+  "05/11/2026|ENTREGA|MOTO|40.0": "Logística (Entregas/Frete/Viagens)",
+  "05/11/2026|ENTREGA|MOTO|12.0": "Logística (Entregas/Frete/Viagens)",
+  "05/11/2026|PATRICK|SUCOS NATURAIS|304.0": "Bebidas (Sucos/Água)",
+  "05/11/2026|SALGADO|PAO DE QUEIJO|225.0": "Mercadoria (Salgados/Fornecedores)",
+  "05/11/2026|SUPERMERCADO|INSUMO|55.62": "Insumos Diversos (Supermercado)",
+  "05/11/2026|PASSOS|CARNE|83.8": "Mercadoria (Salgados/Fornecedores)",
+  "05/11/2026|SUPERMERCADO|INSUMO|208.5": "Insumos Diversos (Supermercado)",
+  "05/11/2026|FUNCIONARIO|IRANEIDE|1113.0": "Pessoal (Salários/Vales/Extras)",
+  "05/11/2026|FUNCIONARIO|EURICO|864.5": "Pessoal (Salários/Vales/Extras)",
+  "05/11/2026|FUNCIONARIO|CECILIA|1245.0": "Pessoal (Salários/Vales/Extras)",
+  "05/11/2026|FUNCIONARIO|MILENA|1160.5": "Pessoal (Salários/Vales/Extras)",
+  "05/11/2026|ENTREGA|MOTO|24.0": "Logística (Entregas/Frete/Viagens)",
+  "06/11/2026|FUNCIONARIO|DOUGLAS AUDITORIA|1000.0": "Pessoal (Salários/Vales/Extras)",
+  "06/11/2026|ENTREGA|MOTO|32.0": "Logística (Entregas/Frete/Viagens)",
+  "06/11/2026|SUPERMERCADO|INSUMO|16.0": "Insumos Diversos (Supermercado)",
+  "06/11/2026|SALGADO|PAO DE QUEIJO|300.0": "Mercadoria (Salgados/Fornecedores)",
+  "06/11/2026|PATRICK|SUCOS NATURAIS|270.0": "Bebidas (Sucos/Água)",
+  "06/11/2026|SUPERMERCADO|INSUMO|82.38": "Insumos Diversos (Supermercado)",
+  "06/11/2026|SUPERMERCADO|INSUMO|207.85": "Insumos Diversos (Supermercado)",
+  "07/11/2026|SUPERMERCADO|INSUMO|39.5": "Insumos Diversos (Supermercado)",
+  "07/11/2026|ENTREGA|MOTO|16.0": "Logística (Entregas/Frete/Viagens)",
+  "07/11/2026|SALGADO|PAO DE QUEIJO|600.0": "Mercadoria (Salgados/Fornecedores)",
+  "07/11/2026|SUPERMERCADO|INSUMO|148.64": "Insumos Diversos (Supermercado)",
+  "07/11/2026|SUPERMERCADO|INSUMO|464.24": "Insumos Diversos (Supermercado)",
+  "07/11/2026|ENTREGA|MOTO|50.6": "Logística (Entregas/Frete/Viagens)",
+  "07/11/2026|FUNCIONARIO|EXTRA|120.0": "Pessoal (Salários/Vales/Extras)",
+  "08/11/2026|FUNCIONARIO|EXTRA|240.0": "Pessoal (Salários/Vales/Extras)",
+  "08/11/2026|SALGADO|PAO DE QUEIJO|125.0": "Mercadoria (Salgados/Fornecedores)",
+  "08/11/2026|SALGADO|PADARIA ALVORADA|6421.78": "Mercadoria (Salgados/Fornecedores)",
+  "09/11/2026|CARTAO|SICREDI|1026.51": "Fatura Cartão Empresarial",
+  "09/11/2026|ENTREGA|MOTO|32.0": "Logística (Entregas/Frete/Viagens)",
+  "09/11/2026|SUPERMERCADO|INSUMO|10.0": "Insumos Diversos (Supermercado)",
+  "09/11/2026|QUEIJO|CANASTRA|43.0": "Insumos Diversos (Supermercado)",
+  "09/11/2026|SALGADO|PAO DE QUEIJO|350.0": "Mercadoria (Salgados/Fornecedores)",
+  "09/11/2026|SUPERMERCADO|INSUMO|172.08": "Insumos Diversos (Supermercado)",
+  "09/11/2026|SUPERMERCADO|INSUMO|555.63": "Insumos Diversos (Supermercado)",
+  "09/11/2026|AMBEV|BEBIDAS|1013.14": "Bebidas (Cerveja/Refrigerante)",
+  "09/11/2026|MARKETING|JOAO|220.0": "Marketing e Diversos",
+  "09/11/2026|ENTREGA|MOTO|16.0": "Logística (Entregas/Frete/Viagens)",
+  "09/11/2026|SUPERMERCADO|INSUMO|29.8": "Insumos Diversos (Supermercado)",
+  "10/11/2026|ENTREGA|MOTO|56.0": "Logística (Entregas/Frete/Viagens)",
+  "10/11/2026|PASSOS|CARNE|86.9": "Mercadoria (Salgados/Fornecedores)",
+  "10/11/2026|SUPERMERCADO|INSUMO|57.07": "Insumos Diversos (Supermercado)",
+  "10/11/2026|SUPERMERCADO|INSUMO|276.55": "Insumos Diversos (Supermercado)",
+  "10/11/2026|SUPERMERCADO|INSUMO|106.2": "Insumos Diversos (Supermercado)",
+  "10/11/2026|SALGADO|TORTA|420.0": "Mercadoria (Salgados/Fornecedores)",
+  "10/11/2026|SALGADO|EMPADAS|675.0": "Mercadoria (Salgados/Fornecedores)",
+  "10/11/2026|ALUGUEL|LOJA|3000.0": "Estrutura (Aluguel/Energia/Internet)",
+  "10/11/2026|SALGADO|PAO DE QUEIJO|200.0": "Mercadoria (Salgados/Fornecedores)",
+  "10/11/2026|PATRICK|SUCOS NATURAIS|258.0": "Bebidas (Sucos/Água)",
+  "10/11/2026|ENTREGA|MOTO|8.0": "Logística (Entregas/Frete/Viagens)",
+  "10/11/2026|SUPERMERCADO|INSUMO|6.7": "Insumos Diversos (Supermercado)",
+  "10/11/2026|INTERNET|LOJA PAGOU ?|50.0": "Estrutura (Aluguel/Energia/Internet)",
+  "11/11/2026|EMBALAGEM|MINEIRINHA|200.0": "Embalagens",
+  "11/11/2026|ENTREGA|MOTO|48.0": "Logística (Entregas/Frete/Viagens)",
+  "11/11/2026|ENTREGA|MOTO|18.0": "Logística (Entregas/Frete/Viagens)",
+  "11/11/2026|PATRICK|SUCOS NATURAIS|252.0": "Bebidas (Sucos/Água)",
+  "11/11/2026|SALGADO|PAO DE QUEIJO|275.0": "Mercadoria (Salgados/Fornecedores)",
+  "11/11/2026|MARCELE|BOLO NO POTE|150.0": "Mercadoria (Salgados/Fornecedores)",
+  "11/11/2026|SUPERMERCADO|INSUMO|193.46": "Insumos Diversos (Supermercado)",
+  "11/11/2026|SUPERMERCADO|INSUMO|303.78": "Insumos Diversos (Supermercado)",
+  "11/11/2026|PASSOS|CARNE|49.52": "Mercadoria (Salgados/Fornecedores)",
+  "12/11/2026|ENTREGA|MOTO|42.0": "Logística (Entregas/Frete/Viagens)",
+  "12/11/2026|SUPERMERCADO|INSUMO|21.9": "Insumos Diversos (Supermercado)",
+  "12/11/2026|PATRICK|SUCOS NATURAIS|68.0": "Bebidas (Sucos/Água)",
+  "12/11/2026|SALGADO|PAO DE QUEIJO|175.0": "Mercadoria (Salgados/Fornecedores)",
+  "12/11/2026|SUPERMERCADO|INSUMO|71.76": "Insumos Diversos (Supermercado)",
+  "12/11/2026|SUPERMERCADO|INSUMO|103.23": "Insumos Diversos (Supermercado)",
+  "12/11/2026|MASSA|PASTEL|248.9": "Mercadoria (Salgados/Fornecedores)",
+  "12/11/2026|ALUGUEL|TRAILER GUARDADO|380.0": "Estrutura (Aluguel/Energia/Internet)",
+  "13/11/2026|ENTREGA|MOTO|16.0": "Logística (Entregas/Frete/Viagens)",
+  "13/11/2026|SUPERMERCADO|INSUMO|1.15": "Insumos Diversos (Supermercado)",
+  "13/11/2026|ENTREGA|MOTO|27.0": "Logística (Entregas/Frete/Viagens)",
+  "14/11/2026|ENTREGA|MOTO|32.0": "Logística (Entregas/Frete/Viagens)",
+  "14/11/2026|SUPERMERCADO|INSUMO|8.95": "Insumos Diversos (Supermercado)",
+  "13/11/2026|SALGADO|PAO DE QUEIJO|200.0": "Mercadoria (Salgados/Fornecedores)",
+  "13/11/2026|SUPERMERCADO|INSUMO|408.63": "Insumos Diversos (Supermercado)",
+  "14/11/2026|SALGADO|PAO DE QUEIJO|300.0": "Mercadoria (Salgados/Fornecedores)",
+  "14/11/2026|SUPERMERCADO|INSUMO|97.96": "Insumos Diversos (Supermercado)",
+  "14/11/2026|LUIS|SUCOS NATURAIS|407.5": "Bebidas (Sucos/Água)",
+  "14/11/2026|SUPERMERCADO|INSUMO|84.15": "Insumos Diversos (Supermercado)",
+  "14/11/2026|FUNCIONARIO|EXTRA|120.0": "Pessoal (Salários/Vales/Extras)",
+  "14/11/2026|ENTREGA|MOTO|34.0": "Logística (Entregas/Frete/Viagens)",
+  "14/11/2026|SUPERMERCADO|INSUMO|32.0": "Insumos Diversos (Supermercado)",
+  "15/11/2026|SALGADO|PAO DE QUEIJO|100.0": "Mercadoria (Salgados/Fornecedores)",
+  "15/11/2026|FUNCIONARIO|EXTRA|120.0": "Pessoal (Salários/Vales/Extras)",
+  "15/11/2026|SALGADO|PADARIA ALVORADA|8596.92": "Mercadoria (Salgados/Fornecedores)",
+  "16/11/2026|AMBEV|BEBIDAS|1042.42": "Bebidas (Cerveja/Refrigerante)",
+  "16/11/2026|SUPERMERCADO|INSUMO|498.25": "Insumos Diversos (Supermercado)",
+  "16/11/2026|ENTREGA|MOTO|32.0": "Logística (Entregas/Frete/Viagens)",
+  "16/11/2026|SALGADO|PAO DE QUEIJO|175.0": "Mercadoria (Salgados/Fornecedores)",
+  "16/11/2026|PATRICK|SUCOS NATURAIS|556.0": "Bebidas (Sucos/Água)",
+  "17/11/2026|SALGADO|TORTA|420.0": "Mercadoria (Salgados/Fornecedores)",
+  "17/11/2026|SUPERMERCADO|INSUMO|6.42": "Insumos Diversos (Supermercado)",
+  "17/11/2026|QUEIJO|CANASTRA|42.5": "Insumos Diversos (Supermercado)",
+  "17/11/2026|SALGADO|EMPADAS|597.0": "Mercadoria (Salgados/Fornecedores)",
+  "17/11/2026|ENTREGA|MOTO|24.0": "Logística (Entregas/Frete/Viagens)",
+  "17/11/2026|SUPERMERCADO|INSUMO|14.9": "Insumos Diversos (Supermercado)",
+  "17/11/2026|SUPERMERCADO|INSUMO|87.99": "Insumos Diversos (Supermercado)",
+  "17/11/2026|ENTREGA|MOTO|25.0": "Logística (Entregas/Frete/Viagens)",
+  "18/11/2026|PASSOS|CARNE|64.27": "Mercadoria (Salgados/Fornecedores)",
+  "18/11/2026|SALGADO|PAO DE QUEIJO|275.0": "Mercadoria (Salgados/Fornecedores)",
+  "18/11/2026|EMBALAGEM|MINEIRINHA|31.0": "Embalagens",
+  "18/11/2026|SUPERMERCADO|INSUMO|53.15": "Insumos Diversos (Supermercado)",
+  "18/11/2026|ENTREGA|MOTO|18.0": "Logística (Entregas/Frete/Viagens)",
+  "19/11/2026|FGTS|FUNCIONARIOS|313.78": "Impostos e Encargos",
+  "19/11/2026|INSS|RECEITA|660.98": "Impostos e Encargos",
+  "19/11/2026|CONTABILIDADE|HONORARIOS|413.0": "Serviços Contábeis",
+  "19/11/2026|SISTEMA|LOJA|196.62": "Estrutura (Aluguel/Energia/Internet)",
+  "19/11/2026|PATRICK|SUCOS NATURAIS|410.0": "Bebidas (Sucos/Água)",
+  "19/11/2026|FUNCIONARIO|VALE CECILIA|800.0": "Pessoal (Salários/Vales/Extras)",
+  "19/11/2026|FUNCIONARIO|VALE MILENA|760.0": "Pessoal (Salários/Vales/Extras)",
+  "19/11/2026|FUNCIONARIO|VALE EURICO|760.0": "Pessoal (Salários/Vales/Extras)",
+  "19/11/2026|FUNCIONARIO|VALE IRANEIDE|768.89": "Pessoal (Salários/Vales/Extras)",
+  "19/11/2026|SUPERMERCADO|INSUMO|31.9": "Insumos Diversos (Supermercado)",
+  "19/11/2026|ENTREGA|MOTO|40.0": "Logística (Entregas/Frete/Viagens)",
+  "19/11/2026|SALGADO|PAO DE QUEIJO|561.0": "Mercadoria (Salgados/Fornecedores)",
+  "19/11/2026|PATRICK|SUCOS NATURAIS|186.0": "Bebidas (Sucos/Água)",
+  "19/11/2026|EMBALAGEM|MINEIRINHA|184.0": "Embalagens",
+  "19/11/2026|SUPERMERCADO|INSUMO|420.64": "Insumos Diversos (Supermercado)",
+  "20/11/2026|FUNCIONARIO|FERIADO|75.0": "Pessoal (Salários/Vales/Extras)",
+  "20/11/2026|FUNCIONARIO|EXTRA|120.0": "Pessoal (Salários/Vales/Extras)",
+  "20/11/2026|MARCELE|BOLO NO POTE|140.0": "Mercadoria (Salgados/Fornecedores)",
+  "21/11/2026|ENTREGA|MOTO|56.0": "Logística (Entregas/Frete/Viagens)",
+  "21/11/2026|SALGADO|PAO DE QUEIJO|314.0": "Mercadoria (Salgados/Fornecedores)",
+  "21/11/2026|SUPERMERCADO|INSUMO|71.88": "Insumos Diversos (Supermercado)",
+  "21/11/2026|SUPERMERCADO|INSUMO|395.74": "Insumos Diversos (Supermercado)",
+  "21/11/2026|ENTREGA|MOTO|26.0": "Logística (Entregas/Frete/Viagens)",
+  "22/11/2026|FUNCIONARIO|EXTRA|150.0": "Pessoal (Salários/Vales/Extras)",
+  "22/11/2026|FUNCIONARIO|EXTRA|240.0": "Pessoal (Salários/Vales/Extras)",
+  "23/11/2026|SALGADO|PADARIA ALVORADA|7820.42": "Mercadoria (Salgados/Fornecedores)",
+  "23/11/2026|AMBEV|BEBIDAS|679.97": "Bebidas (Cerveja/Refrigerante)",
+  "23/11/2026|IMPOSTO|SOBRE VENDAS|5945.78": "Impostos e Encargos",
+  "23/11/2026|SUPERMERCADO|INSUMO|25.47": "Insumos Diversos (Supermercado)",
+  "23/11/2026|SUPERMERCADO|INSUMO|245.33": "Insumos Diversos (Supermercado)",
+  "23/11/2026|SALGADO|PAO DE QUEIJO|275.0": "Mercadoria (Salgados/Fornecedores)",
+  "23/11/2026|ENTREGA|MOTO|8.0": "Logística (Entregas/Frete/Viagens)",
+  "24/11/2026|SUPERMERCADO|INSUMO|74.33": "Insumos Diversos (Supermercado)",
+  "24/11/2026|SALGADO|TORTA|420.0": "Mercadoria (Salgados/Fornecedores)",
+  "24/11/2026|SALGADO|EMPADAS|405.0": "Mercadoria (Salgados/Fornecedores)",
+  "24/11/2026|SEGURO DE VIDA|FUNCIONARIOS|80.77": "Manutenção e Estrutura Diversos",
+  "24/11/2026|ENTREGA|MOTO|40.0": "Logística (Entregas/Frete/Viagens)",
+  "24/11/2026|SUPERMERCADO|INSUMO|4.88": "Insumos Diversos (Supermercado)",
+  "24/11/2026|SALGADO|PAO DE QUEIJO|175.0": "Mercadoria (Salgados/Fornecedores)",
+  "25/11/2026|PATRICK|SUCOS NATURAIS|660.0": "Bebidas (Sucos/Água)",
+  "24/11/2026|ENTREGA|MOTO|10.0": "Logística (Entregas/Frete/Viagens)",
+  "25/11/2026|EMBALAGEM|MINEIRINHA|240.5": "Embalagens",
+  "25/11/2026|SUPERMERCADO|INSUMO|34.72": "Insumos Diversos (Supermercado)",
+  "25/11/2026|SUPERMERCADO|INSUMO|261.29": "Insumos Diversos (Supermercado)",
+  "25/11/2026|SALGADO|PAO DE QUEIJO|200.0": "Mercadoria (Salgados/Fornecedores)",
+  "25/11/2026|ENTREGA|MOTO|32.0": "Logística (Entregas/Frete/Viagens)",
+  "26/11/2026|ENTREGA|MOTO|32.0": "Logística (Entregas/Frete/Viagens)",
+  "26/11/2026|SALGADO|PAO DE QUEIJO|225.0": "Mercadoria (Salgados/Fornecedores)",
+  "26/11/2026|SUPERMERCADO|INSUMO|27.59": "Insumos Diversos (Supermercado)",
+  "26/11/2026|SUPERMERCADO|MART MINAS|163.24": "Insumos Diversos (Supermercado)",
+  "29/11/2026|CARTAO|ITAU|350.79": "Fatura Cartão Empresarial",
+  "27/11/2026|SUPERMERCADO|INSUMO|9.2": "Insumos Diversos (Supermercado)",
+  "27/11/2026|SUPERMERCADO|INSUMO|38.44": "Insumos Diversos (Supermercado)",
+  "27/11/2026|PATRICK|SUCOS NATURAIS|240.0": "Bebidas (Sucos/Água)",
+  "27/11/2026|SALGADO|PAO DE QUEIJO|200.0": "Mercadoria (Salgados/Fornecedores)",
+  "27/11/2026|SUPERMERCADO|INSUMO|410.42": "Insumos Diversos (Supermercado)",
+  "27/11/2026|PASSOS|CARNE|60.61": "Mercadoria (Salgados/Fornecedores)",
+  "28/11/2026|ENTREGA|MOTO|40.0": "Logística (Entregas/Frete/Viagens)",
+  "28/11/2026|SALGADO|PAO DE QUEIJO|250.0": "Mercadoria (Salgados/Fornecedores)",
+  "28/11/2026|SUPERMERCADO|INSUMO|125.58": "Insumos Diversos (Supermercado)",
+  "28/11/2026|SUPERMERCADO|INSUMO|18.98": "Insumos Diversos (Supermercado)",
+  "28/11/2026|SUPERMERCADO|INSUMO|174.43": "Insumos Diversos (Supermercado)",
+  "28/11/2026|ENTREGA|MOTO|18.0": "Logística (Entregas/Frete/Viagens)",
+  "28/11/2026|EXAME|MILENA|30.0": "Pessoal (Salários/Vales/Extras)",
+  "28/11/2026|FUNCIONARIO|ADIANTAMENTO MILENA|20.0": "Pessoal (Salários/Vales/Extras)",
+  "28/11/2026|FUNCIONARIO|EXTRA|120.0": "Pessoal (Salários/Vales/Extras)",
+  "29/11/2026|FUNCIONARIO|EXTRA|120.0": "Pessoal (Salários/Vales/Extras)",
+  "29/11/2026|SALGADO|PAO DE QUEIJO|125.0": "Mercadoria (Salgados/Fornecedores)",
+  "30/11/2026|SALGADO|PADARIA ALVORADA|5907.6": "Mercadoria (Salgados/Fornecedores)",
+  "30/11/2026|FUNCIONARIO|CECILIA|250.0": "Pessoal (Salários/Vales/Extras)",
+  "30/11/2026|FUNCIONARIO|IRANEIDE|968.19": "Pessoal (Salários/Vales/Extras)",
+  "30/11/2026|FUNCIONARIO|MILENA|630.0": "Pessoal (Salários/Vales/Extras)",
+  "30/11/2026|FUNCIONARIO|EURICO|237.5": "Pessoal (Salários/Vales/Extras)",
+  "30/11/2026|PATRICK|SUCOS NATURAIS|194.0": "Bebidas (Sucos/Água)",
+  "30/11/2026|SUPERMERCADO|INSUMO|367.85": "Insumos Diversos (Supermercado)",
+  "30/11/2026|AMBEV|BEBIDAS|632.49": "Bebidas (Cerveja/Refrigerante)",
+  "30/11/2026|SALGADO|PAO DE QUEIJO|175.0": "Mercadoria (Salgados/Fornecedores)",
+  "30/11/2026|SUPERMERCADO|INSUMO|41.88": "Insumos Diversos (Supermercado)",
+  "30/11/2026|ENTREGA|MOTO|47.0": "Logística (Entregas/Frete/Viagens)"
+ }
+}
